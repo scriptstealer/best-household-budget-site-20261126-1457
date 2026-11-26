@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hearth Ledger — Household Budget for the Calloway Family</title>
+<meta name="description" content="Hearth Ledger keeps one household's money in one place: month overview, transactions, budgets, bills, savings goals and reports. Works offline, your edits stay on your device.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="brand-mark" aria-hidden="true">&#8962;</span>
+    <div>
+      <h1>Hearth Ledger</h1>
+      <p class="tagline">The Calloway household budget &middot; November 2026</p>
+    </div>
+  </div>
+  <nav class="main-nav" aria-label="Sections">
+    <a href="#/dashboard" data-route="dashboard">Dashboard</a>
+    <a href="#/transactions" data-route="transactions">Transactions</a>
+    <a href="#/budgets" data-route="budgets">Budgets</a>
+    <a href="#/bills" data-route="bills">Bills &amp; Savings</a>
+    <a href="#/reports" data-route="reports">Reports</a>
+  </nav>
+  <div class="month-picker">
+    <label for="month-select">Month</label>
+    <select id="month-select" aria-label="Choose month"></select>
+  </div>
+</header>
+
+<main id="app" aria-live="polite">
+  <section id="view-dashboard" class="view" aria-label="Dashboard"></section>
+  <section id="view-transactions" class="view" aria-label="Transactions" hidden></section>
+  <section id="view-budgets" class="view" aria-label="Budgets" hidden></section>
+  <section id="view-bills" class="view" aria-label="Bills and savings" hidden></section>
+  <section id="view-reports" class="view" aria-label="Reports" hidden></section>
+</main>
+
+<footer class="footer">
+  <p>Hearth Ledger is a demo budget for one fictional household. Every figure is invented; your edits are saved only in this browser (localStorage) and never leave your device.</p>
+  <p><button id="reset-demo" type="button">Reset demo data</button></p>
+</footer>
+
+<script src="data.js"></script>
+<script src="format.js"></script>
+<script src="store.js"></script>
+<script src="charts.js"></script>
+<script src="views.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
